@@ -1,0 +1,80 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="description" content="The personal portfolio of Nandu Prasad Poloju, featuring original paintings, software projects, and an engineering journey.">
+<meta name="theme-color" content="#132920">
+<title>Nandu Prasad Poloju | Portfolio</title>
+<link rel="stylesheet" href="styles.css">
+</head>
+<body id="top">
+<a class="skip" href="#main">Skip to content</a>
+<header class="mast"><nav class="wrap nav" aria-label="Main navigation">
+<a class="brand" href="#top">Nandu Prasad<span>.</span></a>
+<div class="links"><a href="#gallery">Paintings</a><a href="#work">Project</a><a href="#education">Education</a><a href="#connect">Connect</a></div>
+</nav></header>
+<main id="main">
+<section class="hero"><div class="wrap hero-grid">
+<div class="hero-copy"><p class="eyebrow">Nandu Prasad Poloju</p><h1>I build.<br>I <em>paint.</em></h1><p class="intro">I’m an engineering graduate who builds software, paints, and makes time for movies, music, and books.</p>
+<div class="actions"><a class="button primary" href="#gallery">Explore my paintings</a><a class="button secondary" href="#work">See what I’m building</a></div></div>
+<figure class="hero-art"><a href="pic3.jpeg" aria-label="View the autumn painting in full"><img src="pic3.jpeg" alt="Two figures walking beneath brilliant yellow and red autumn foliage" width="1280" height="960" fetchpriority="high"></a><figcaption>Autumn Walk <span>Original painting</span></figcaption></figure>
+</div></section>
+<section id="gallery" class="wrap section">
+<div class="section-head"><div><p class="eyebrow">The studio</p><h2>Selected paintings</h2></div><p>My original work, from a bright autumn path to a quiet still life. Select any painting for a closer look.</p></div>
+<div class="gallery">
+<figure class="art landscape"><a href="pic1.jpeg" aria-label="Enlarge Across the Blue"><img src="pic1.jpeg" alt="Vishnu on Garuda descending over blue waves toward an elephant holding a red flower" width="1280" height="834" loading="lazy"></a><figcaption>Across the Blue <span>Mythology</span></figcaption></figure>
+<figure class="art landscape"><a href="pic3.jpeg" aria-label="Enlarge Autumn Walk"><img src="pic3.jpeg" alt="A pair of walkers on a blue path under red, green and gold trees" width="1280" height="960" loading="lazy"></a><figcaption>Autumn Walk <span>Landscape</span></figcaption></figure>
+<figure class="art portrait"><a href="pic2.jpeg" aria-label="Enlarge By the Water"><img src="pic2.jpeg" alt="Pale tree trunks and green foliage beside blue-gray water" width="960" height="1280" loading="lazy"></a><figcaption>By the Water <span>Landscape</span></figcaption></figure>
+<figure class="art portrait"><a href="pic4.jpeg" aria-label="Enlarge The Flute"><img src="pic4.jpeg" alt="Two faces, a flute, and pale green leaves on a textured earth-toned surface" width="960" height="1280" loading="lazy"></a><figcaption>The Flute <span>Mythology</span></figcaption></figure>
+<figure class="art portrait"><a href="pic5.jpeg" aria-label="Enlarge Copper and Crimson"><img src="pic5.jpeg" alt="Warm metal vessels behind two red fruits in a still life" width="960" height="1280" loading="lazy"></a><figcaption>Copper and Crimson <span>Still life</span></figcaption></figure>
+</div></section>
+<section id="work" class="project"><div class="wrap section project-grid">
+<div><p class="eyebrow status">In development</p><h2>Gas Cylinder<br>Management System</h2><p>GCMS is my active software project for industrial gas businesses. It brings cylinder inventory, customer records, and field operations together, with a way to track individual cylinders through delivery, return, and refill.</p><ul class="stack" aria-label="Technology stack"><li>Spring Boot</li><li>MySQL</li><li>Flutter</li></ul></div>
+<div class="workflow"><h3>The cylinder workflow</h3><ol><li>Track individual cylinders in inventory</li><li>Assign field staff and manage deliveries</li><li>Record returns and refills</li></ol></div>
+</div></section>
+<section id="education" class="wrap section education">
+<div><p class="eyebrow">Technical journey</p><h2>Education &amp;<br>learning</h2></div>
+<div class="timeline">
+<article><p class="eyebrow">Undergraduate degree</p><h3>B.Tech</h3><p>Malla Reddy Engineering College</p></article>
+<article><p class="eyebrow">Postgraduate diploma</p><h3>PG-DAC</h3><p>C-DAC · Post Graduate Diploma in Advanced Computing</p></article>
+<article><p class="eyebrow">Independent study</p><h3>GATE preparation</h3><p>Engineering fundamentals and technical problem-solving</p></article>
+</div></section>
+<section class="interests"><div class="wrap section interests-grid"><div><p class="eyebrow">About me</p><h2>Outside the IDE</h2></div><div><p>I like trying new ideas and seeing what I can make with them. Away from software, you’ll find me painting, watching a movie, listening to music, or reading a book.</p></div></div></section>
+</main>
+<footer id="connect"><div class="wrap section"><div class="section-head"><div><p class="eyebrow">Connect</p><h2>Find me online</h2></div></div>
+<!-- Set the real profile URLs in the profiles object below. -->
+<ul class="socials"><li data-profile="instagram"><span>Instagram</span><small>Profile link coming soon</small></li><li data-profile="youtube"><span>YouTube</span><small>Profile link coming soon</small></li><li data-profile="x"><span>X</span><small>Profile link coming soon</small></li><li data-profile="linkedin"><span>LinkedIn</span><small>Profile link coming soon</small></li></ul>
+<div class="footer-end"><span>Nandu Prasad Poloju</span><a href="#top">Back to top</a></div></div></footer>
+<dialog id="viewer" aria-labelledby="art-title"><div class="viewer-head"><h2 id="art-title"></h2><form method="dialog"><button autofocus aria-label="Close painting">Close</button></form></div><img id="full-art" alt=""></dialog>
+<script>
+const profiles = { instagram: 'https://www.instagram.com/nanduprasad99?gwpx=MWJpbTZoMzU5NGozMA%3D%3D&utm_source=qr', youtube: 'https://youtube.com/@lofostuff?si=fUcE8Oo9_qbnt9mK', x: 'https://x.com/nanduprasad99', linkedin: 'https://www.linkedin.com/in/nandu-prasad-98a32b155/' };
+for (const item of document.querySelectorAll('[data-profile]')) {
+  const url = profiles[item.dataset.profile];
+  if (!url) continue;
+  const link = document.createElement('a');
+  link.href = url;
+  link.textContent = item.querySelector('span').textContent;
+  item.replaceChildren(link);
+}
+const viewer = document.querySelector('#viewer');
+const fullArt = document.querySelector('#full-art');
+if (typeof viewer.showModal === 'function') {
+  document.querySelectorAll('.art a, .hero-art a').forEach(link => {
+    link.addEventListener('click', event => {
+      if (event.ctrlKey || event.metaKey || event.shiftKey || event.altKey) return;
+      event.preventDefault();
+      const figure = link.closest('figure');
+      document.querySelector('#art-title').textContent = figure.querySelector('figcaption').firstChild.textContent.trim();
+      fullArt.src = link.href;
+      fullArt.alt = link.querySelector('img').alt;
+      viewer.showModal();
+    });
+  });
+  viewer.addEventListener('click', event => {
+    if (event.target === viewer) viewer.close();
+  });
+}
+</script>
+</body>
+</html>
